@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-04",
-    "edition": "morning",
-    "inputTokens": 53955,
-    "outputTokens": 49474,
-    "estimatedCostUSD": 0.2411,
-    "model": "claude-haiku-4-5-20251001"
-  },
-  {
     "date": "2026-10-05",
     "edition": "morning",
     "inputTokens": 56647,
@@ -477,6 +469,14 @@
     "inputTokens": 55725,
     "outputTokens": 50579,
     "estimatedCostUSD": 0.2469,
+    "model": "claude-haiku-4-5-20251001"
+  },
+  {
+    "date": "2026-12-04",
+    "edition": "morning",
+    "inputTokens": 55607,
+    "outputTokens": 49108,
+    "estimatedCostUSD": 0.2409,
     "model": "claude-haiku-4-5-20251001"
   }
 ]
