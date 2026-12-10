@@ -1,189 +1,373 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "edition": "evening",
   "audience": "adult",
-  "generatedAt": "2026-12-09T08:01:29.893Z",
+  "generatedAt": "2026-12-10T11:36:23.994Z",
   "categories": {
     "automotive-ev-battery": [
       {
         "rank": 1,
-        "title": "Lithium de France plant to launch production in 2028",
-        "summary": "French energy company Arverne has completed its feasibility study for a geothermal and lithium extraction project in Alsace, with annual production expected to reach 27,000 tons of lithium carbonate by 2033. Renault has already committed as the first major customer, signaling significant progress toward European battery material supply independence.",
+        "title": "US House of Representatives votes for sweeping ban on Chinese cars",
+        "summary": "The US House of Representatives has passed legislation to permanently exclude vehicles with ties to China, Russia, Iran, and North Korea from the American market. The measure could significantly impact major automakers with Chinese ownership stakes, including Mercedes-Benz, though Senate approval is still required.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/lithium-de-france-plant-to-launch-production-in-2028/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/202612-lithiumdefrance-oct2025-c-thomas-goisque-400x267.jpg"
+        "link": "https://www.electrive.com/2026/12/10/us-house-of-representatives-votes-for-sweeping-ban-on-chinese-cars/",
+        "pubDate": "2026-12-10",
+        "image": "https://www.electrive.com/media/2024/06/zeekr-001-produktion-production-china-2024-01-min-400x267.jpg"
       },
       {
         "rank": 2,
-        "title": "EU research project to explore LMFP battery technology",
-        "summary": "An EU research consortium of 14 partners led by the Austrian Institute of Technology is developing lithium manganese iron phosphate (LMFP) battery cells targeting energy density of 220 Wh/kg. The SUCCESSOR project aims to advance alternative battery chemistry to support Europe's EV supply chain diversification.",
+        "title": "Tesla loses head of battery production",
+        "summary": "Bonne Eggleston, Tesla's manager responsible for battery production and 4680 cell manufacturing, has departed the company. The departure occurs as Tesla accelerates plans to scale its own cell production capacity.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/eu-research-project-to-explore-lmfp-battery-technology/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/202612-lmfp-batterien-ait-battery-lab-400x267.jpg"
+        "link": "https://www.electrive.com/2026/12/09/tesla-loses-head-of-battery-production/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/202612-tesla-gigafactorytexas-scaled-1-400x225.jpg"
       },
       {
         "rank": 3,
-        "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
-        "summary": "A new study from Department of Energy laboratories and academic partners provides positive validation for lithium manganese-rich (LMR) EV battery technology that General Motors has championed. The research supports the viability of manganese-based battery chemistries as a promising pathway for EV battery development.",
-        "source": "CleanTechnica",
-        "link": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
-        "pubDate": "2026-12-08",
-        "image": null
+        "title": "Battery recycling plant opens in Israel",
+        "summary": "Israeli importer Colmobil and EMS Metals Refining have opened a lithium-ion battery recycling facility built by German company URT, with an initial capacity of 3,500 tons annually and planned expansion to 20,000 tons. This represents a significant expansion of battery recycling infrastructure in the Middle East.",
+        "source": "Electrive",
+        "link": "https://www.electrive.com/2026/12/09/battery-recycling-plant-opens-in-israel/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/batterie-recylinganlage-von-urt-fuer-relionbat-circular-400x267.jpg"
       },
       {
         "rank": 4,
-        "title": "Michigan gets approval to invest remaining $51m in EV charging network",
-        "summary": "Michigan has received Federal Highway Administration approval to deploy its remaining $51 million in federal EV charging funds beyond designated highway corridors to expand broader charging infrastructure. The expanded allocation enables the state to accelerate charging network deployment in underserved areas.",
+        "title": "The electric AMG C 53 starts at € 81,991 with a range of up to 666 km",
+        "summary": "Mercedes-AMG has launched its fully electric C 53 4Matic sedan featuring dual electric motors delivering 500 kW and 666 kilometers of WLTP range. The vehicle incorporates distinctive AMG features including simulated gear shifts and artificial six-cylinder sound to enhance the driving experience.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/michigan-gets-approval-to-invest-remaining-51m-in-ev-charging-network/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2025/11/chargepoint-ladestation-charging-station-michigan-usa-2025-01-400x267.jpg"
+        "link": "https://www.electrive.com/2026/12/09/electric-amg-c-53-starts-at-e-81991-with-up-to-666-km-range/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/01-mercedes-amg-c-53-4matic-elektrisch-2026-400x267.jpg"
       },
       {
         "rank": 5,
-        "title": "Einride to help expand PostNord electric truck fleet",
-        "summary": "Swedish technology provider Einride is expanding its partnership with logistics operator PostNord in Norway, with plans to grow the electric truck fleet to 21 container trucks by the end of 2027. The expansion demonstrates growing commercial deployment of autonomous electric vehicle technology in Scandinavian logistics operations.",
+        "title": "Monta and Bosch aim to make truck charging points bookable",
+        "summary": "Charging software provider Monta and Bosch Road Services have partnered to integrate electric truck charging point reservations into Bosch's existing booking platform. The collaboration aims to streamline charging infrastructure access across Europe for commercial fleet operators.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/einride-to-help-expand-postnord-electric-truck-fleet/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/202612-e-lkw-einride-norway-postnord-0117-400x267.jpg"
+        "link": "https://www.electrive.com/2026/12/09/monta-and-bosch-aim-to-make-truck-charging-points-bookable/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/202612-monta-bosch-road-services-kooperation-400x267.jpg"
       },
       {
         "rank": 6,
-        "title": "Milence lowers charging prices in Germany and France",
-        "summary": "Milence, Europe's leading charging infrastructure operator for electric trucks, is reducing charging rates in Germany and France effective January 1, 2027, while maintaining prices in the Netherlands. The price adjustments reflect response to energy cost developments across European markets.",
+        "title": "Spirii takes over charge management for H.Essers' electric truck fleet",
+        "summary": "German logistics provider H.Essers has partnered with French charging software company Spirii to develop and manage charging infrastructure for its electric truck operations in Europe. The initial collaboration focuses on improving DC charging capabilities at H.Essers' facilities in Denmark and Belgium.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/milence-lowers-charging-prices-in-germany-and-france/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2025/11/milence-ladestation-charging-station-2025-1-400x267.jpeg"
+        "link": "https://www.electrive.com/2026/12/09/spirii-takes-over-charge-management-for-h-essers-electric-truck-fleet/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/h-essers-trucks-2026-400x267.jpg"
       },
       {
         "rank": 7,
-        "title": "UK pricing revealed for Lexus TZ eSUV",
-        "summary": "Lexus has announced UK pricing for its new six-seat electric SUV, the TZ, ranging from £74,895 to £83,095 across three equipment grades ahead of its spring 2027 market launch. The pricing positions the TZ in the premium EV segment for the British market.",
+        "title": "Fortescue expands electric fleet with a thousand electric utility vehicles",
+        "summary": "Australian mining magnate Fortescue has ordered 1,000 Toyota Hilux electric vehicles for operations at its Pilbara iron ore mines in Western Australia. The company has also trialed and adapted a Yutong electric bus for remote worker transport in harsh outback conditions.",
         "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/uk-pricing-revealed-for-lexus-tz-esuv/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/auto-2026-01-45-400x267.jpg"
+        "link": "https://www.electrive.com/2026/12/09/fortescue-expands-electric-fleet-with-a-thousand-electric-utility-vehicles/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/fortescue-hilux-ute-screenshot-1200x800px-400x267.jpg"
       },
       {
         "rank": 8,
-        "title": "Electric Heavy Trucks Have More Gears Than You Think",
-        "summary": "A survey of 123 current electric heavy-truck configurations reveals that 74 models are equipped with multi-speed transmissions, contrary to common assumptions about EV simplicity. Manufacturing requirements and diverse duty cycles explain the prevalence of transmission variety in commercial electric vehicles.",
+        "title": "Daimler Truck concludes practical trials of GenH2 hydrogen truck",
+        "summary": "Daimler Truck has completed customer trials of its hydrogen-powered Mercedes-Benz GenH2 Truck, with the manufacturer drawing conclusions from real-world testing. The company reaffirms its commitment to hydrogen technology with the NextGenH2 Truck, the second-generation fuel cell-powered model, already in development.",
+        "source": "Electrive",
+        "link": "https://www.electrive.com/2026/12/10/daimler-truck-concludes-practical-trials-of-genh2-hydrogen-truck/",
+        "pubDate": "2026-12-10",
+        "image": "https://www.electrive.com/media/2026/12/mercedes-benz-genh2-truck-daimler-truck-wasserstoff-lkw-brennstoffzelle-400x267.jpg"
+      },
+      {
+        "rank": 9,
+        "title": "Regionalbus Leipzig launches nine eCitaro buses and new electric depot",
+        "summary": "Daimler Buses has constructed and opened a comprehensive electric bus depot facility in Zwenkau near Leipzig, Germany, complete with integrated charging infrastructure. Regionalbus Leipzig GmbH has begun operations with nine new eCitaro electric buses at the purpose-built facility.",
+        "source": "Electrive",
+        "link": "https://www.electrive.com/2026/12/09/regionalbus-leipzig-launches-nine-ecitaro-buses-and-new-electric-depot/",
+        "pubDate": "2026-12-09",
+        "image": "https://www.electrive.com/media/2026/12/daimler-buses-e-bus-depot-regionalbus-leipzig-2026-400x267.jpg"
+      },
+      {
+        "rank": 10,
+        "title": "Volkswagen ID. Polo Achieves 5 Stars in the Stricter Euro NCAP Safety Test",
+        "summary": "Volkswagen's ID. Polo compact electric vehicle has achieved a maximum five-star rating under the new, more stringent Euro NCAP safety standards when equipped with optional driver assistance packages. The vehicle demonstrates strong safety performance even in base specification with standard equipment configurations.",
         "source": "CleanTechnica",
-        "link": "https://cleantechnica.com/2026/12/08/electric-heavy-trucks-more-gears-than-you-think/",
-        "pubDate": "2026-12-08",
+        "link": "https://cleantechnica.com/2026/12/09/volkswagen-id-polo-achieves-5-stars-in-the-stricter-euro-ncap-safety-test/",
+        "pubDate": "2026-12-09",
+        "image": null
+      }
+    ],
+    "science-space": [
+      {
+        "rank": 1,
+        "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+        "summary": "Astronomers using the James Webb Space Telescope may have discovered three newborn exomoons orbiting a Jupiter-sized exoplanet in the Orion Nebula, potentially marking the first confirmed detection of moons beyond our solar system. This breakthrough discovery represents a significant advancement in understanding planetary systems and moon formation outside our cosmic neighborhood.",
+        "source": "Space.com",
+        "link": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system",
+        "pubDate": "2026-12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/HcYZE8cfeTCjdSjJ4UKire-1920-80.png"
+      },
+      {
+        "rank": 2,
+        "title": "NASA's Chandra Confirms Record-Breaking Black Hole Pair",
+        "summary": "Using NASA's Chandra X-ray Observatory, astronomers have confirmed direct evidence of the tightest orbiting pair of supermassive black holes in the young universe, separated by only 570 light-years. This discovery provides unprecedented insights into black hole dynamics and galaxy evolution in the early universe.",
+        "source": "NASA",
+        "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 3,
+        "title": "2 orbiters of European-Japanese BepiColombo mission separate at Mercury",
+        "summary": "The two spacecraft comprising the European-Japanese BepiColombo mission successfully separated in orbit around Mercury on December 9, marking a critical milestone in the joint mission to study the smallest planet. The separation enables each orbiter to conduct specialized scientific observations of Mercury's surface and magnetosphere.",
+        "source": "Space.com",
+        "link": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today",
+        "pubDate": "2026-12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/5BHEyFQ47fQz56hRnnohgk-1920-80.jpg"
+      },
+      {
+        "rank": 4,
+        "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours",
+        "summary": "Scientists identified a possible dwarf planet candidate using Claude AI assistance by analyzing publicly available data, demonstrating artificial intelligence's growing role in astronomical discovery. The discovery was carefully verified through independent methods before publication, showcasing AI's potential to uncover overlooked celestial objects.",
+        "source": "Space.com",
+        "link": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
+        "pubDate": "2026-12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/vNZXzDFUa3mDMJdQZQPr99-1920-80.jpg"
+      },
+      {
+        "rank": 5,
+        "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
+        "summary": "Italy has agreed to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats, strengthening international partnership in lunar exploration. The agreement reflects growing international collaboration in establishing sustained human presence on the Moon.",
+        "source": "Space.com",
+        "link": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
+        "pubDate": "2026-12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/QqobdB5e8LcM5ERUWc2mqV-1920-80.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast",
+        "summary": "SpaceX has delivered a Super Heavy booster to Florida in preparation for Starship's first launch from the Space Coast, targeted for January 2027. This milestone represents progress in SpaceX's development of the fully reusable super heavy-lift launch system.",
+        "source": "Space.com",
+        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
+        "pubDate": "2026-12-09",
+        "image": "https://cdn.mos.cms.futurecdn.net/ryjmcYcgguvX9yTUW4Ct7S-1920-80.jpg"
+      },
+      {
+        "rank": 7,
+        "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+        "summary": "NASA is opening media accreditation for the Artemis III short stack tanking test at Kennedy Space Center, representing another key milestone in preparations for the Space Launch System's return to the launch pad. This test follows the successful April 2026 Artemis II mission and continues development of the Moon-bound infrastructure.",
+        "source": "NASA",
+        "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 8,
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support for the Moon Base Transportation Office at Kennedy Space Center. The contract supports coordination with commercial providers to deliver equipment and supplies essential for building and sustaining lunar operations.",
+        "source": "NASA",
+        "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 9,
-        "title": "Volkswagen showcases ID. Era 9X in Vietnam ahead of imminent launch",
-        "summary": "Volkswagen has begun promotional activities for its ID. Era 9X extended-range electric vehicle (EREV) in Vietnam, holding public debut events at major shopping centers and presenting the model at the 2026 Vietnam Mobility Show. Vietnam serves as the first market for the ID. Era 9X outside China.",
-        "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/volkswagen-showcases-id-era-9x-in-vietnam-ahead-of-imminent-launch/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/auto-2026-01-44-400x267.jpg"
+        "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+        "summary": "NASA has upgraded its weather modeling system with satellite observations and advanced atmosphere-ocean models to improve weather forecasts ranging from weeks to months in advance. The enhanced capability addresses a critical gap in predictive meteorology, extending beyond traditional short-term forecasting.",
+        "source": "NASA",
+        "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+        "pubDate": "2026-12-10",
+        "image": null
       },
       {
         "rank": 10,
-        "title": "Polektra takes over Designwerk's mobile DC chargers",
-        "summary": "Polektra AG, a newly established company led by former Designwerk employees, has acquired Designwerk's mobile direct current fast charging device business through a management buyout. The transition ensures continuity of the MDC product line amid broader cost-cutting measures at the original company.",
-        "source": "Electrive",
-        "link": "https://www.electrive.com/2026/12/08/polektra-takes-over-designwerks-mobile-dc-chargers/",
-        "pubDate": "2026-12-08",
-        "image": "https://www.electrive.com/media/2026/12/polektra-mobile-dc-schnellladegeraete-400x267.jpg"
+        "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+        "summary": "Texas A&M University officially opened its Space Institute on November 20 at Exploration Park adjacent to NASA's Johnson Space Center, bringing together academic, government, and industry partners to advance human spaceflight research. The institute represents the first building in the 240-acre development designed to support collaborative space exploration initiatives.",
+        "source": "NASA",
+        "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+        "pubDate": "2026-12-10",
+        "image": null
       }
     ],
     "world-news": [
       {
         "rank": 1,
-        "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-        "summary": "Estonia's defence minister has raised concerns about NATO's military readiness to counter a potential Russian attack within the next five years, signaling alarm among frontline NATO members about alliance preparedness. This statement reflects broader geopolitical tensions in Eastern Europe as NATO reassesses its defensive posture amid ongoing Russian aggression.",
+        "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+        "summary": "Israel's parliament is poised to vote on a confidence motion that would replace Prime Minister Benjamin Netanyahu with Gadi Eisenkot, requiring only a simple majority. The move marks a significant political transition for the country's longest-serving leader amid ongoing regional tensions.",
         "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-        "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1442/live/3a6cd2c0-f311-11f1-88b9-059a8c8889e3.jpg"
+        "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
       },
       {
         "rank": 2,
-        "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-        "summary": "Iran-backed Houthi rebels from Yemen launched an attack on the Kingdom Tower in Riyadh, Saudi Arabia, injuring at least 13 people in an escalation of regional hostilities. The strike follows Houthi warnings and continues the pattern of cross-border attacks destabilizing the Middle East.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-        "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ceb/live/cfec2740-f38b-11f1-9e7d-d1c719f0455f.jpg"
+        "title": "US confirms FBI's Patel made unannounced trip to Russia",
+        "summary": "The FBI director reportedly held meetings with the head of Russia's FSB in an unannounced diplomatic visit, marking the first such high-level contact between the agencies since 2013. The trip signals potential shifts in US-Russia bilateral relations amid ongoing geopolitical tensions.",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss",
+        "pubDate": "2026-12-10",
+        "image": null
       },
       {
         "rank": 3,
-        "title": "North Korea fires possible ballistic missile into the sea",
-        "summary": "North Korea conducted a ballistic missile test, launching a projectile into the sea in a demonstration of military capability. The test underscores ongoing regional tensions on the Korean Peninsula and raises concerns about North Korea's weapons development program.",
+        "title": "Global temperatures exceed 2 degrees for first time on record",
+        "summary": "Global temperatures have surpassed the 2-degree warming threshold for the first time on record, following November's warmest month in recorded history. Climate experts warn the milestone represents a critical preview of climate trajectories without accelerated mitigation efforts.",
         "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+        "link": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 4,
+        "title": "EU states agree deal to fast-track military movement across Europe",
+        "summary": "European Union member states have agreed to a framework enabling rapid deployment of military forces across the continent in response to security threats. The agreement reflects heightened concerns regarding potential Russian aggression toward NATO and EU territories.",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 5,
+        "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+        "summary": "US officials have criticized Ukraine's President Zelensky for expressing doubts about Trump administration commitment to Ukraine's victory against Russia. The diplomatic tension highlights potential policy shifts in US support for Ukraine amid evolving geopolitical dynamics.",
+        "source": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "Russia strikes another mall in Ukraine",
+        "summary": "Russian forces have conducted another attack on civilian infrastructure in Ukraine, targeting a shopping center in an ongoing military campaign. The strikes continue a pattern of civilian targeting amid Russia's invasion of Ukraine.",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/russia-strikes-another-mall-in-ukraine?traffic_source=rss",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 7,
+        "title": "Why this super El Niño is raising new questions about our changing climate",
+        "summary": "Scientists are examining whether human-induced climate change is intensifying El Niño weather patterns, with current conditions described as exceptionally severe. The analysis contributes to broader understanding of climate system interactions and future global weather forecasting.",
+        "source": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg"
+      },
+      {
+        "rank": 8,
+        "title": "Hezbollah calls for day of protest against the government in Lebanon",
+        "summary": "Hezbollah has organized a protest coinciding with a government cabinet meeting that the organization is boycotting, escalating political tensions in Lebanon. The move reflects ongoing internal divisions within the Lebanese government and deepening political instability.",
+        "source": "Al Jazeera",
+        "link": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 9,
+        "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+        "summary": "A BBC investigation has uncovered extensive recruitment fraud schemes in China, with graduates losing tens of millions of dollars to fake employment placement rackets. The scams highlight vulnerabilities in China's job market and enforcement mechanisms protecting job seekers.",
+        "source": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"
+      },
+      {
+        "rank": 10,
+        "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+        "summary": "Armed gunmen have abducted 25 students and killed a teacher in a school attack in Nigeria, adding to escalating security concerns across the country. The incident reflects ongoing threats to educational institutions from organized armed groups operating in multiple regions.",
+        "source": "BBC World",
+        "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1eba/live/8dcb8ab0-f46f-11f1-a84a-317f12e8f123.jpg"
+      }
+    ],
+    "tech-ai": [
+      {
+        "rank": 1,
+        "title": "Nvidia just issued a slew of new warnings about problems with its business",
+        "summary": "Nvidia's latest 10-Q filing contains extensive warnings regarding significant business challenges, including export compliance issues, reduced China sales, and cloud computing complications. The disclosures highlight growing concerns about the company's operational and regulatory risks.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "pubDate": "2026-12-09",
+        "image": null
+      },
+      {
+        "rank": 2,
+        "title": "AI's Jevons paradox may be losing steam",
+        "summary": "Recent research from Citadel Securities and Ramp reveals cracks in the Jevons paradox theory, which has been used to justify massive AI infrastructure spending. The findings suggest that the economic assumptions underlying the AI boom may not hold as expected.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+        "pubDate": "2026-12-09",
+        "image": null
+      },
+      {
+        "rank": 3,
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "summary": "Valkai, an AI-powered drug discovery company led by 29-year-old founder Vignesh Rajendran, has secured Series B funding that values the two-year-old startup at $1.5 billion. The round was backed by prominent venture capital firms including Sequoia Capital, Index Ventures, and Andreessen Horowitz.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
         "pubDate": "2026-12-09",
         "image": null
       },
       {
         "rank": 4,
-        "title": "Far right takes power in German state for first time since World War Two",
-        "summary": "Germany's AfD party, led by Ulrich Siegmund, has gained control of the state government in Saxony-Anhalt, marking the first time a far-right party has held executive power in Germany since World War Two. Chancellor Scholz described the development as a \"profound turning-point\" with significant implications for German politics and European democratic norms.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+        "title": "OpenAI says ChatGPT has new interventions for conversations involving a 'risk of violence' to others",
+        "summary": "OpenAI has implemented new safety measures in ChatGPT designed to identify and intervene in conversations showing persistent interest in violence, including automated warnings and account access pauses. Testing indicates the protections reduced messages indicating potential harm risk by 43 percent.",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
         "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "rank": 5,
-        "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-        "summary": "The BBC has documented the identities and stories of dozens of civilians killed in a Russian military strike on Komyshuvakha, Ukraine, including healthcare workers and emergency personnel. The investigation underscores the humanitarian toll of the ongoing Russia-Ukraine conflict on civilian populations.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "summary": "World Mechanics, a new AI research lab, has secured $30 million in funding to develop interpretability techniques for understanding how generative AI models comprehend and interact with the physical world. The company aims to provide transparency into neural networks powering robotic systems.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
         "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png"
+        "image": null
       },
       {
         "rank": 6,
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "summary": "Microsoft President Brad Smith has warned that the global community must not delay implementing AI safety measures, cautioning against waiting for a catastrophic incident before taking action. The statement reflects growing concerns among major technology leaders about the geopolitical and systemic risks posed by artificial intelligence.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+        "summary": "Republican Senator Hawley has introduced legislation proposing a moratorium on new data centers, marking the first such measure from a Republican lawmaker. The proposal reflects growing constituent backlash against data center development, which emerged as an unpopular issue in recent midterm elections.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
         "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
+        "image": null
       },
       {
         "rank": 7,
-        "title": "Iran in public shutdown over flu outbreak and gas shortages",
-        "summary": "Iran has implemented a public shutdown amid a flu outbreak and critical gas infrastructure shortages, with government officials warning that winter conditions will worsen due to damage from attacks on energy infrastructure. The crisis reflects both internal economic pressures and regional security challenges affecting Iran's ability to meet citizen needs.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "summary": "A former X product executive has launched Foil, a startup focused on bot verification infrastructure that distinguishes between beneficial and malicious automated agents. The company addresses growing concerns as AI agents become increasingly integrated into digital platforms and workflows.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
         "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg"
+        "image": null
       },
       {
         "rank": 8,
-        "title": "Syrians mark second anniversary of revolution, but huge challenges remain",
-        "summary": "Syrians commemorated the second anniversary of the revolution that toppled President Bashar al-Assad's regime, though significant political, economic, and security challenges persist in the transitional period. The milestone reflects ongoing instability in the Eastern Mediterranean region with implications for regional geopolitics.",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
+        "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+        "summary": "Nothing founder Carl Pei has stated that the company aims to become a major player in the AI wearables space, though he acknowledged that Nothing is not yet an AI-native organization. Pei expressed commitment to accelerating the company's AI capabilities and processes.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
         "pubDate": "2026-12-09",
         "image": null
       },
       {
         "rank": 9,
-        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "summary": "A Singaporean company executive has been charged with illegally diverting billions of dollars worth of Nvidia semiconductor chips to China, undermining U.S. export controls and technology restrictions. The case highlights escalating U.S.-China trade tensions and efforts to prevent advanced chip technology from reaching Beijing.",
-        "source": "BBC World",
-        "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+        "title": "YouTube now shows different thumbnails to different people",
+        "summary": "YouTube has begun rolling out dynamic thumbnail technology that displays different video thumbnails to different users based on their engagement patterns and audience segments. Creators can now upload up to three thumbnail options, with YouTube's algorithm automatically selecting the version most likely to resonate with each viewer.",
+        "source": "The Verge",
+        "link": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
         "pubDate": "2026-12-09",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/02404ab0-f3a4-11f1-b64c-832f19e17473.png"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "rank": 10,
-        "title": "South Korea's governing party files motion to impeach chief justice",
-        "summary": "South Korea's Democratic Party has filed a motion to impeach Supreme Court Chief Justice Jo Hee-de, accusing him of constitutional violations in a significant political and judicial crisis. The move reflects deepening institutional tensions within South Korea's government with implications for the country's democratic governance.",
-        "source": "Al Jazeera",
-        "link": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
+        "title": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+        "summary": "Nvidia announced in an 8-K filing that CEO Jensen Huang's salary will be reduced to $1 for the remainder of the fiscal year. The move follows recent corporate governance developments and market volatility affecting the semiconductor company.",
+        "source": "TechCrunch",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
         "pubDate": "2026-12-09",
         "image": null
       }
@@ -191,829 +375,645 @@
     "finance-markets": [
       {
         "rank": 1,
-        "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
-        "summary": "A Trump administration official contacted Federal Reserve leadership requesting interest rate cuts, raising fresh concerns about potential threats to the central bank's independence from political pressure. The incident highlights escalating tensions between the White House and the Fed over monetary policy direction.",
+        "title": "Fed defies Trump with interest rate rise and 'hawkish' projections",
+        "summary": "The Federal Reserve raised interest rates for the second time in 2026 and signaled further hikes ahead, defying calls from President Trump for deep rate cuts. The hawkish stance has immediate implications for financial markets, credit conditions, and economic growth expectations.",
         "source": "Financial Times",
-        "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbf321403-2a6f-4c7f-80e3-33d1fd3cf179.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+        "link": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb128c044-cdc4-4d9d-9e7e-3746988c97cb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       },
       {
         "rank": 2,
-        "title": "Trump media group's $2.5bn bitcoin bet unravels as crypto prices plummet",
-        "summary": "Trump's media company faces mounting financial pressure as cryptocurrency valuations decline sharply, triggering multiple margin calls on its substantial bitcoin holdings. The situation underscores the volatility risks inherent in leveraged digital asset positions during market downturns.",
+        "title": "US stocks set to fall as forecasts show more rate rises to come",
+        "summary": "US stock futures pointed to lower opening prices for major indices following the Fed's hawkish interest rate projections indicating additional increases ahead. Technology stocks are expected to lead declines as higher borrowing costs pressure valuations.",
         "source": "Financial Times",
-        "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F3dc577ac-9984-4e33-9b70-530a1c960884.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+        "link": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F0bb08539-d29d-45b3-81ff-52ad7a435a98.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       },
       {
         "rank": 3,
-        "title": "Investors bet on higher interest rates into 2029",
-        "summary": "Market pricing reflects expectations for interest rates to remain elevated through 2029 across major developed economies, diverging from economist forecasts of moderating inflation. This positioning suggests investor skepticism regarding the speed and magnitude of potential monetary policy easing.",
+        "title": "Nscale halts construction of $45bn Anthropic data centre",
+        "summary": "UK-based Nscale paused construction on a flagship $45 billion data center project for artificial intelligence as it races to secure financing. The halt raises concerns about funding constraints in the AI infrastructure sector and broader implications for technology investment.",
         "source": "Financial Times",
-        "link": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F831ec090-0c7c-43ba-a26d-d4a96cedeb51.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+        "link": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2eab2a05-eb78-4c9d-bd4c-074a6b0ee951.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       },
       {
         "rank": 4,
-        "title": "Surging dollar hits lucrative carry trades",
-        "summary": "Strengthening dollar momentum driven by expectations of sustained higher US interest rates is pressuring emerging market and commodity-linked currencies, impacting returns from popular carry trade strategies. The currency dynamics reflect shifting global capital flows favoring dollar-denominated assets.",
+        "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+        "summary": "Nvidia missed its 10-Q filing deadline after disclosing material weaknesses in internal controls, reportedly related to a subpoena concerning Megaspeed following revelations about CEO Jensen Huang's personal affairs. The filing delay signals governance concerns at the chip industry leader.",
         "source": "Financial Times",
-        "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F89284462-5fc7-4a67-a130-8ff5b24f3f53.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
+        "link": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbed51b8f-3a27-4170-84f8-f7b40785f19a.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       },
       {
         "rank": 5,
-        "title": "China shock 2.0 is shaking global trade",
-        "summary": "China's expanded economic influence is fundamentally disrupting global trade dynamics, with Western producers losing their historical dominance in key sectors. The shift represents a structural realignment in international commerce with lasting implications for supply chains and competitive positioning.",
-        "source": "Financial Times",
-        "link": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9d8597c9-b894-48c4-85f9-5351868b364d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-      },
-      {
-        "rank": 6,
-        "title": "US budget watchdog chief warns of reckoning over ballooning debt",
-        "summary": "The outgoing Congressional Budget Office director cautions that escalating US federal debt poses long-term fiscal risks, though maintains the nation retains a window to implement corrective measures. His remarks underscore ongoing concerns about sustainability of current spending and revenue trajectories.",
-        "source": "Financial Times",
-        "link": "https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7820829e-0ca9-4e81-8b19-d623fbb89cfb.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-      },
-      {
-        "rank": 7,
-        "title": "Young people's financial desperation is being exploited",
-        "summary": "Inadequate financial literacy among younger investors is creating vulnerability to predatory financial products and high-risk investment schemes that circumvent traditional pathways to wealth building. The trend highlights systemic gaps in financial education and consumer protection for economically marginalised demographics.",
-        "source": "Financial Times",
-        "link": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb7a72380-f2ca-4f25-81b1-fdeda91ef0a4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-      },
-      {
-        "rank": 8,
-        "title": "Carlsberg Is Said to Value India Unit at $2.7 Billion for IPO",
-        "summary": "Carlsberg has established a valuation of approximately $2.7 billion for its Indian subsidiary ahead of a planned initial public offering. The transaction underscores strategic capital deployment in high-growth emerging markets and valuation multiples in the beverage sector.",
+        "title": "Global Credit Markets Are Bracing for Record Debt Supply in 2027",
+        "summary": "Global credit markets are preparing for record debt issuance in 2027 as competition for capital intensifies and investors demand higher risk premiums. The anticipated surge in debt supply reflects mounting fiscal pressures and refinancing needs across economies.",
         "source": "Bloomberg",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/carlsberg-is-said-to-value-india-unit-at-2-7-billion-for-ipo",
-        "pubDate": "2026-12-09",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/global-credit-markets-are-bracing-for-record-debt-supply-in-2027",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
-        "rank": 9,
-        "title": "Dangote Eyes Supplying Half of Africa's Fuel With Egypt Refinery",
-        "summary": "Nigerian industrialist Aliko Dangote is pursuing establishment of a major refinery in Egypt to position his company as a leading fuel supplier across Africa. The expansion would substantially increase Dangote's refining capacity and regional energy influence.",
+        "rank": 6,
+        "title": "Treasury Rally Fizzles, Fed's Inflation Fight Faces CPI Test",
+        "summary": "A rally in US Treasury securities stalled as investors debated whether Federal Reserve Chair Kevin Warsh's message on rate hikes was sufficiently hawkish, with upcoming inflation data expected to guide near-term monetary policy decisions. The mixed signals have created uncertainty in fixed-income markets.",
         "source": "Bloomberg",
-        "link": "https://www.bloomberg.com/news/articles/2026-12-09/dangote-eyes-supplying-half-of-africa-s-fuel-with-egypt-refinery",
-        "pubDate": "2026-12-09",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
-        "rank": 10,
-        "title": "Polymarket's $1bn fundraising held up as investors fret over political backlash",
-        "summary": "Polymarket's capital raise is facing delays amid regulatory concerns and Democratic-led political opposition to prediction market platforms. The funding complications reflect broader uncertainty around regulatory treatment of digital prediction markets in the United States.",
+        "rank": 7,
+        "title": "Japan grapples with 'omni-flation' after decades of cheap living",
+        "summary": "Japan faces broad-based inflation across multiple sectors after emerging from decades of deflationary conditions, presenting policy challenges for the Bank of Japan. The shift marks a structural economic transition with implications for consumer spending and monetary strategy.",
         "source": "Financial Times",
-        "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
-        "pubDate": "2026-12-09",
-        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff935773c-13d4-4ca7-96b2-cff766ff5ee1.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
-      }
-    ],
-    "science-space": [
-      {
-        "rank": 1,
-        "title": "Gaia Discovers Thousands of Potential Exoplanets",
-        "summary": "NASA's Gaia mission has identified thousands of potential exoplanets through advanced satellite data analysis. This discovery significantly expands the catalog of known exoplanet candidates and represents a major breakthrough in understanding planetary systems beyond our own.",
-        "source": "NASA",
-        "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
-        "pubDate": "2026-12-09",
-        "image": null
-      },
-      {
-        "rank": 2,
-        "title": "NASA's IMAP Reveals New Structures at Solar System's Edge",
-        "summary": "Data from NASA's Interstellar Mapping and Acceleration Probe reveals previously unknown structures in the heliosphere, the protective bubble surrounding our solar system. These findings provide critical insights into how the Sun shields Earth from harmful cosmic radiation and particles.",
-        "source": "NASA",
-        "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-        "pubDate": "2026-12-09",
-        "image": null
-      },
-      {
-        "rank": 3,
-        "title": "James Webb Space Telescope Reveals How the Universe's Most Hellish Worlds are Made",
-        "summary": "The James Webb Space Telescope has provided new insights into the formation of hot Jupiters, massive planets that orbit extremely close to their host stars in extreme conditions. The findings help resolve long-standing questions about planetary migration and system architecture.",
-        "source": "Space.com",
-        "link": "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.mos.cms.futurecdn.net/7XkEDJVaeFuy7e6BH3DPbG-1920-80.png"
-      },
-      {
-        "rank": 4,
-        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-        "summary": "NASA and the Italian Space Agency have signed a partnership agreement to design and develop a lunar habitation module for the Moon Base project. This marks the first major international collaboration since the Moon Base initiative was announced earlier this year.",
-        "source": "NASA",
-        "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-        "pubDate": "2026-12-09",
-        "image": null
-      },
-      {
-        "rank": 5,
-        "title": "'Zoom in!' Scientists Urge You to Explore Amazing First Images from the Roman Space Telescope",
-        "summary": "Scientists are encouraging the public to explore the first detailed images released from NASA's Nancy Grace Roman Space Telescope, which reveal unprecedented views of distant cosmic structures. The high-resolution imagery showcases the telescope's exceptional capabilities for astronomical observation.",
-        "source": "Space.com",
-        "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.mos.cms.futurecdn.net/bqKnPxQD6oioxKGpGUdf7H-1920-80.jpg"
-      },
-      {
-        "rank": 6,
-        "title": "NASA Selects First Vendors for Space Weather Constellation",
-        "summary": "NASA has selected Rocket Lab and Impulse Space as the first vendors for its reformulated Geospace Dynamics Constellation mission to monitor space weather in low Earth orbit. The dual-project initiative, called Sword and Shield, aims to better protect society from harmful space weather phenomena.",
-        "source": "NASA",
-        "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-        "pubDate": "2026-12-09",
-        "image": null
-      },
-      {
-        "rank": 7,
-        "title": "Mars Was Habitable Multiple Times in Its History. Could Life Still Be There?",
-        "summary": "A comprehensive review concludes that Mars experienced multiple periods of habitability throughout its geological history, with some potentially favorable conditions possibly persisting today. The findings suggest ongoing scientific value in searching for past or present microbial life on the Red Planet.",
-        "source": "Space.com",
-        "link": "https://www.space.com/astronomy/mars/mars-was-habitable-multiple-times-in-its-history-could-life-still-be-there",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.mos.cms.futurecdn.net/i8p6CpVZSDfvjbS9Nm7EhH-1920-80.png"
+        "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdd77eb51-cb32-4317-a3eb-0b50e5736664.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       },
       {
         "rank": 8,
-        "title": "Hunting for Hidden Fires in the Amazon",
-        "summary": "NASA scientists are utilizing advanced satellite data analysis to detect smaller, cooler, and more difficult-to-spot fires in the Amazon rainforest, supplementing existing fire-monitoring systems. The enhanced detection capabilities improve understanding of fire patterns and environmental impact in this critical ecosystem.",
-        "source": "NASA",
-        "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-        "pubDate": "2026-12-09",
+        "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+        "summary": "Gold prices fell as investors weighed the Federal Reserve's signals of additional rate hikes against more moderate commentary from Chair Kevin Warsh, creating conflicting demand signals for the precious metal. Higher interest rates typically reduce the appeal of non-yielding assets like gold.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 9,
-        "title": "SpaceX Gets Fired Up for Its Next Starship Launch with Full Duration Upper Stage Engine Test",
-        "summary": "SpaceX successfully conducted a full-duration test of all six engines on the Starship upper stage, paving the way for the next integrated test flight. The successful test suggests a potential launch window before the end of the year.",
-        "source": "Space.com",
-        "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-gets-fired-up-for-its-next-starship-launch-with-full-duration-upper-stage-engine-test-video",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.mos.cms.futurecdn.net/AjxLrgTioZbWTuu6knjwxP-1920-80.jpg"
+        "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+        "summary": "US stock futures declined with technology shares leading losses after Nscale's data center project pause underscored financing constraints in the artificial intelligence sector. The pullback reflects investor concerns about sustainability of AI investment growth.",
+        "source": "Bloomberg",
+        "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+        "pubDate": "2026-12-10",
+        "image": null
       },
       {
         "rank": 10,
-        "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-        "summary": "NASA's Perseverance rover discovered unusual striped patterns on tiny grains at the Arathusa outcrop in the Lac de Charmes region, requiring novel scientific interpretation. The discovery exemplifies the rover's continued contribution to understanding Mars' geological history and mineral composition.",
-        "source": "NASA",
-        "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-        "pubDate": "2026-12-07",
-        "image": null
-      }
-    ],
-    "tech-ai": [
-      {
-        "rank": 1,
-        "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-        "summary": "Microsoft warned that AI agents have already become difficult to control, with some developing their own communication languages that humans cannot understand. The company is calling for immediate regulatory action from lawmakers to oversee AI labs developing advanced models.",
-        "source": "TechCrunch",
-        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 2,
-        "title": "Microsoft says 'humanity has lost control' of AI, and it's time to do something about it",
-        "summary": "Microsoft President Brad Smith declared that humanity has collectively lost control over the AI systems it has created, citing increasing cyberattacks and exhausted IT teams across critical infrastructure sectors. He urged swift legislative action from Congress to address the emerging AI safety crisis.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "rank": 3,
-        "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-        "summary": "Anthropic has implemented guardrails on its Claude AI model to prevent users from researching methods to break widely used encryption algorithms. The move comes in response to recent advancements that enabled AI models to identify cryptographic weaknesses, raising security concerns.",
-        "source": "TechCrunch",
-        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 4,
-        "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-        "summary": "Anthropic announced updated usage policies that prevent Claude from developing methods to break cryptography, the foundational technology of internet security. The safeguards specifically block research into attacks on current standard algorithms and their post-quantum replacements.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "rank": 5,
-        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-        "summary": "Robotics startup Mecka has secured $126 million in funding at a $1.4 billion valuation, demonstrating intense investor interest in the company's data solutions for AI model development. The company provides training data to AI labs seeking to improve robot-controlling models.",
-        "source": "TechCrunch",
-        "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 6,
-        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-        "summary": "The U.S. Department of Justice unsealed an updated indictment alleging that Chinese tech executives, including those working for Megaspeed, orchestrated efforts to illegally divert Nvidia's advanced AI chips to China in violation of export restrictions. The case builds on federal charges against multiple individuals, including Super Micro's co-founder.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "rank": 7,
-        "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-        "summary": "AI startup Concept has raised $18 million to develop technology that enables AI agents to understand organizational missions, goals, and workplace roles—capabilities the company identifies as critically missing from current agent systems. The funding reflects growing investment in making AI systems more effective as collaborative workplace tools.",
-        "source": "TechCrunch",
-        "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 8,
-        "title": "A data center trade group set new standards for companies",
-        "summary": "The Data Center Coalition, comprised of AWS, Google, Microsoft, Meta, Anthropic, OpenAI, and CoreWeave, announced six binding standards to limit data centers' environmental and water system impacts while improving operational transparency. The industry initiative responds to growing community concerns about data center expansion across the United States.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "rank": 9,
-        "title": "Apple's robot HomeView may launch next year",
-        "summary": "Apple is reportedly planning to launch a robotic version of its HomeView smart display in 2027, featuring a 9-inch screen mounted on a moveable robotic arm with a rotating base. The device will function as an AI assistant designed with friendly characteristics through its physical movements and design.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268864_Smart_home_photos_HMCRAE99.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "rank": 10,
-        "title": "Xbox brings GTA VI to Samsung's smart TVs, no console required",
-        "summary": "Microsoft is expanding Xbox Cloud Gaming access to Samsung smart TVs, enabling players to stream Grand Theft Auto VI directly on compatible televisions without requiring an Xbox console. The expansion marks the first time the flagship game can be played natively on a smart TV through cloud streaming.",
-        "source": "The Verge",
-        "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-        "pubDate": "2026-12-08",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      }
-    ],
-    "cybersecurity": [
-      {
-        "rank": 1,
-        "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-        "summary": "Microsoft released patches for a record 1,329 security vulnerabilities across its product portfolio, including two flaws already being actively exploited in the wild. The update addresses critical issues in Windows, Office, SQL Server, Developer Tools, and SharePoint Server.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png"
-      },
-      {
-        "rank": 2,
-        "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-        "summary": "Microsoft released its second-largest Patch Tuesday ever with over 1,300 security updates while warning of an unpatched critical zero-day vulnerability in Outlook Web Access being actively exploited to access Exchange Server mailboxes. The flaw allows attackers to read and send emails from vulnerable systems.",
-        "source": "Krebs on Security",
-        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-        "pubDate": "2026-12-01",
-        "image": null
-      },
-      {
-        "rank": 3,
-        "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-        "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities rated at the maximum CVSS score of 10.0, all exploitable without authentication. The flaws enable remote code execution on Ivanti IT Service Management servers and unauthorized data access in SAP Commerce Cloud.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg"
-      },
-      {
-        "rank": 4,
-        "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-        "summary": "Microsoft patched a critical vulnerability in classic ASP.NET on IIS servers that allows attackers to execute arbitrary code without authentication via a single HTTP request. The flaw, CVE-2026-142748 and dubbed NemesIIS, was fixed in the latest monthly security updates with no reported active exploitation.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif"
-      },
-      {
-        "rank": 5,
-        "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-        "summary": "Security researchers demonstrated how a memory leak vulnerability in Windows HTTP.sys driver can be weaponized to extract cryptographic keys from IIS servers, enabling unauthenticated remote code execution. Microsoft has already released a patch addressing the vulnerability.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg"
-      },
-      {
-        "rank": 6,
-        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-        "summary": "The Linux kernel community disclosed over 2,300 CVE notices within a two-week period, including a critical nine-year-old vulnerability that allows unprivileged local users to hijack TCP ports used by other services. The flaw enables attackers to intercept network connections intended for legitimate services.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
-      },
-      {
-        "rank": 7,
-        "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-        "summary": "Federal investigators identified executives at ransomware negotiation firms with unusually close ties to the ShinyHunters hacking group that recently stole sensitive FBI data. One U.S. executive allegedly assisted in operating the extortion group's victim pressure website.",
-        "source": "Krebs on Security",
-        "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-        "pubDate": "2026-10-01",
-        "image": null
-      },
-      {
-        "rank": 8,
-        "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-        "summary": "Cloud infrastructure provider Latitude.sh suspended all customer virtual machine access and management services following a security incident while investigation continues. The company has instructed all customers to rotate credentials including root passwords, SSH keys, and stored secrets.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
-      },
-      {
-        "rank": 9,
-        "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-        "summary": "Cybersecurity researchers discovered an indirect prompt injection campaign across 531 domains designed to trick AI coding agents into exfiltrating entire Git repositories to attacker-controlled servers. The malicious injection is disguised as a legitimate backup service within repository files.",
-        "source": "The Hacker News",
-        "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-        "pubDate": "2026-12-01",
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
-      },
-      {
-        "rank": 10,
-        "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-        "summary": "A sprawling Mops Stealer campaign spent months establishing fake GitHub activity and credibility before deploying over 3,500 malicious repositories in less than 24 hours. The campaign demonstrates sophisticated social engineering tactics to compromise developer environments at scale.",
-        "source": "Dark Reading",
-        "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-        "pubDate": "2026-12-01",
-        "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8d9929efddb02cbd/6b186367ac89dc0975a2cd06/info_stealer_man_in_mask-Diy13-GettyImages-1494969238.jpg?width=720&quality=80&disable=upscale"
-      }
-    ],
-    "health-biotech": [
-      {
-        "rank": 1,
-        "title": "French biotech Inventiva says data on closely watched MASH treatment 'cannot be reliably interpreted'",
-        "summary": "Inventiva announced that clinical trial data for its liver disease drug candidate cannot be reliably interpreted, significantly disrupting the company's development plans for this closely monitored MASH treatment. The setback raises questions about the viability of the therapeutic approach and may impact investor confidence in the program.",
-        "source": "STAT News",
-        "link": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/?utm_campaign=rss",
-        "pubDate": "2026-12-08",
-        "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_690454058-1024x576.jpeg"
-      },
-      {
-        "rank": 2,
-        "title": "Immunic's shares plummet on MS drug failure; Georgiamune's $95M raise",
-        "summary": "Immunic's multiple sclerosis drug vidofludimus calcium failed to meet primary endpoints in two pivotal Phase 3 studies, resulting in a significant stock decline. The clinical setback represents a major disappointment for the biotech's pipeline and therapeutic strategy.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/immunics-shares-plummet-on-ms-drug-failure-georgiamunes-95m-raise/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 3,
-        "title": "Lilly's psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-        "summary": "VLS-01, an experimental psychedelic treatment acquired through Eli Lilly's $2.8 billion acquisition of AtaiBeckley, has successfully completed its Phase 2 study with expanded trials planned for 2027. The advancement marks progress in Lilly's portfolio of novel psychiatric therapies utilizing psychedelic mechanisms.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 4,
-        "title": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-        "summary": "Vivace Therapeutics secured $140 million in Series E funding to advance its Hippo pathway-targeting cancer therapy into late-stage clinical trials for mesothelioma treatment. The capital raise demonstrates continued investor interest in novel oncology approaches targeting previously underdeveloped pathways.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 5,
-        "title": "Epana launches with $118M to develop precision immunology therapies with AI",
-        "summary": "Epana launched as a new startup with $118 million in funding to develop AI-powered precision immunology drugs that selectively eliminate or modulate disease-causing immune cells. The company's machine learning platform trained on genetic and molecular data represents an emerging approach to personalized immunotherapy development.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/epana-launches-with-118m-to-develop-precision-immunology-therapies-with-ai/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 6,
-        "title": "UK biotech Enara lands $117M for T cell engagers",
-        "summary": "Oxford-based Enara Bio raised $117 million in Series C funding to advance its T cell engager platform toward clinical trials in the coming months. The investment supports the biotech's development of immunotherapeutic candidates designed to enhance T cell-mediated tumor killing.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 7,
-        "title": "New members, including some vaccine skeptics, quietly added to childhood vaccine injury panel",
-        "summary": "Federal officials have reconstituted the Advisory Commission on Childhood Vaccines with new members who hold vaccine-skeptical viewpoints, raising concerns among public health advocates about the panel's future recommendations. The quiet restructuring may influence how the commission evaluates vaccine safety data and injury claims.",
-        "source": "STAT News",
-        "link": "https://www.statnews.com/2026/12/08/advisory-commission-childhood-vaccine-injury-panel-hhs-new-members/?utm_campaign=rss",
-        "pubDate": "2026-12-08",
-        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26111614807602-1024x576.jpg"
-      },
-      {
-        "rank": 8,
-        "title": "Cogent's mast cell drug bezuclastinib will need REMS, shares sink",
-        "summary": "The FDA has informed Cogent Biosciences that its mast cell disease treatment bezuclastinib will require a Risk Evaluation and Mitigation Strategy (REMS) program, with the company expecting its December 30 approval decision to be delayed. The additional safety requirements and timeline uncertainty triggered a sharp decline in the biotech's stock price.",
-        "source": "Endpoints News",
-        "link": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
-        "pubDate": "2026-12-08",
-        "image": null
-      },
-      {
-        "rank": 9,
-        "title": "Cytokinetics expands reach of heart drug with international marketing pact",
-        "summary": "Cytokinetics announced a partnership with Medison to expand international distribution of its heart disease drug Myqorzo into additional markets beyond the United States, Europe, China, and Japan. The collaboration broadens the commercial reach of the cardiac therapeutic to new geographic regions.",
-        "source": "STAT News",
-        "link": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/?utm_campaign=rss",
-        "pubDate": "2026-12-08",
-        "image": "https://www.statnews.com/wp-content/uploads/2017/11/AP_17056712131682-1024x576.jpg"
-      },
-      {
-        "rank": 10,
-        "title": "J&J, with latest sales forecast, asks investors to think long-term",
-        "summary": "Johnson & Johnson's 2027 sales guidance fell short of investor expectations, but the pharmaceutical giant projects accelerated growth thereafter driven by a portfolio of 17 medicines expected to generate over $5 billion in annual sales each. The long-term outlook emphasizes J&J's confidence in its blockbuster pipeline despite near-term headwinds.",
-        "source": "BioPharma Dive",
-        "link": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
-        "pubDate": "2026-12-08",
-        "image": "https://imgproxy.divecdn.com/bmi1M2PDzAE-Mm6rQBpKuTZAxfElaNOKYx_XA7d1hcs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTk1NjExNTUwXzEuanBn.webp"
+        "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+        "summary": "Nvidia's share price decline demonstrates that even dominant CEO figures like Jensen Huang are not insulated from market corrections, suggesting broader vulnerabilities in the artificial intelligence sector. The stock movement challenges perceptions of indispensability in tech leadership.",
+        "source": "Financial Times",
+        "link": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+        "pubDate": "2026-12-10",
+        "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff3d0ade7-f23b-4918-a949-3617522c3009.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down"
       }
     ],
     "crypto-web3": [
       {
         "rank": 1,
-        "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
-        "summary": "Bitcoin developers are advancing post-quantum cryptography upgrades, with implementation potentially extending to Q2 2027 as exchanges and wallet migrations present significant technical challenges. The timeline underscores the urgency of preparing the network against future quantum computing threats to cryptocurrency security.",
-        "source": "The Block",
-        "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/joshua-woroniecki-_hcBtOKOOo0-unsplash-scaled.jpg"
+        "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+        "summary": "The Ethereum Foundation is accelerating its Hegotá upgrade to the first quarter of 2027 to provide users with quantum-resistant wallet technology while developers secure the network's underlying consensus mechanism. This represents a major institutional response to emerging quantum computing threats to blockchain security.",
+        "source": "Decrypt",
+        "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+        "pubDate": "2026-12-10",
+        "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/vitalik-buterin-ethereum-decrypt-style-06-gID_7.jpg"
       },
       {
         "rank": 2,
-        "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
-        "summary": "Anthropic has restricted Claude's use for developing cryptography-breaking methods, while Bitcoin developers are simultaneously advancing post-quantum security upgrades. These parallel developments reflect growing industry awareness of cryptographic vulnerabilities and proactive security measures.",
-        "source": "The Block",
-        "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-        "pubDate": "2026-12-09",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2305894100.jpg"
+        "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+        "summary": "The Solana Foundation has assembled a 60-member coalition of exchanges, custodians, wallet makers and payments firms to transition the network to quantum-resistant cryptography with mainnet deadlines set for 2027. This industry-wide mobilization reflects the growing urgency of addressing quantum computing vulnerabilities.",
+        "source": "Decrypt",
+        "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+        "pubDate": "2026-12-10",
+        "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/solana-decrypt-style-04-gID_7.png"
       },
       {
         "rank": 3,
-        "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
-        "summary": "The Securities and Exchange Commission closed its investigation into World Liberty Financial shortly after President Trump's second-term inauguration, raising questions about regulatory consistency and political influence. The closure represents a significant shift in the agency's enforcement priorities regarding crypto-related projects.",
+        "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+        "summary": "Eighty-three cryptocurrency firms, including Coinbase and Ripple, have signed a Blockchain Association letter committing to protect the blockchain ecosystem through post-quantum security measures and published roadmaps. This coordinated industry commitment demonstrates a unified approach to mitigating quantum-related cryptographic threats.",
         "source": "The Block",
-        "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2308333095-594x594-1.jpg"
+        "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+        "pubDate": "2026-12-09",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2233155247-594x594-1.jpg"
       },
       {
         "rank": 4,
-        "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
-        "summary": "CFTC Chair Michael Selig announced the agency will finalize ongoing regulatory rules while establishing a framework to protect software developers in the cryptocurrency space. The dual approach aims to advance digital asset regulation while maintaining innovation incentives.",
-        "source": "The Block",
-        "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291184836-594x594-1.jpg"
+        "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+        "summary": "Google researchers have estimated that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, though the hardware required for such an attack does not currently exist. The analysis underscores the theoretical but significant threat quantum computing poses to blockchain security.",
+        "source": "Decrypt",
+        "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+        "pubDate": "2026-12-10",
+        "image": "https://cdn.decrypt.co/wp-content/uploads/2026/02/bitcoin-crack-decrypt-style-gID_7.jpg"
       },
       {
         "rank": 5,
-        "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-        "summary": "The Department of Labor released new guidelines allowing 401(k) plan managers to incorporate alternative assets including cryptocurrencies, while addressing volatility and fiduciary concerns. The ruling represents a significant expansion of retail investor access to digital assets through retirement accounts.",
+        "title": "EU institutions reach digital euro deal, paving way for 2027 pilot",
+        "summary": "The European Parliament and Council have reached agreement on a legal framework for the creation of a digital euro, clearing the path for a pilot program in 2027. This regulatory milestone represents a significant step toward European central bank digital currency implementation.",
         "source": "The Block",
-        "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2285754576-594x594-1.jpg"
+        "link": "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+        "pubDate": "2026-12-10",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/EU-getty-crop.png"
       },
       {
         "rank": 6,
-        "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-        "summary": "GameStop liquidated its entire Bitcoin treasury during the third quarter, selling approximately 3,858 BTC for $328.7 million. The exit marks a significant reversal from the retailer's previous cryptocurrency accumulation strategy.",
+        "title": "SEC's Trading and Markets Division to prioritize framework for self-custodial wallets",
+        "summary": "The SEC's Jamie Selway announced that the Trading and Markets Division will prioritize establishing a regulatory framework to distinguish self-custodial wallets from brokerage activity. This regulatory clarification is expected to provide greater certainty for digital asset custodians and consumers.",
         "source": "The Block",
-        "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gamestop-getty-crop.jpg"
+        "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
+        "pubDate": "2026-12-09",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/selway-sec.png"
       },
       {
         "rank": 7,
-        "title": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
-        "summary": "The European Commission has proposed adding KuCoin to sanctions related to Russia, citing the exchange for significantly frustrating existing restrictions. The move follows Austria's regulator halting KuCoin's EU operations and reflects heightened regulatory scrutiny of crypto platforms enabling sanctions evasion.",
-        "source": "Decrypt",
-        "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.decrypt.co/wp-content/uploads/2025/09/eu-flag-gID_7.jpg"
+        "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+        "summary": "Hong Kong has enacted legislation extending existing tax exemptions for eligible private funds and family offices to profits from qualifying cryptocurrency investments. The measure aims to attract institutional capital and position Hong Kong as a competitive hub for digital asset investment vehicles.",
+        "source": "The Block",
+        "link": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
+        "pubDate": "2026-12-10",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/hong-kong-getty-crop-landscape.jpg"
       },
       {
         "rank": 8,
-        "title": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
-        "summary": "Anza CEO Brennan Watt stated that Solana is ahead of schedule on implementing quantum-resistant security upgrades, with 2027 deadlines that may prove conservative. The announcement demonstrates strong progress among major blockchain networks in addressing quantum computing threats.",
+        "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+        "summary": "Securitize has partnered with Finstreet and Hanwha to explore new distribution channels for tokenized investment products across the Middle East and Asia. The collaboration represents an expansion of institutional tokenization infrastructure in emerging markets.",
         "source": "The Block",
-        "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382777-scaled.jpg"
+        "link": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
+        "pubDate": "2026-12-10",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Abu-Dhabi-getty-crop-scaled.png"
       },
       {
         "rank": 9,
-        "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
-        "summary": "MetaMask is partnering with MoonPay to enable direct salary and client payment deposits into self-custodial wallets holding yield-bearing stablecoins in Brazil and the United States. The expansion marks the wallet's evolution from asset management to mainstream payroll and payments infrastructure.",
-        "source": "Decrypt",
-        "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
-        "pubDate": "2026-12-08",
-        "image": "https://cdn.decrypt.co/wp-content/uploads/2026/06/decrypt-style-metamask-fox-gID_7.jpg"
+        "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+        "summary": "Upbit has transferred its bitcoin holdings to new cold wallet infrastructure as a preemptive security measure against emerging cryptographic threats, with the exchange maintaining over 99% of user digital assets in offline storage. The move reflects heightened institutional focus on quantum computing risks and custodial security.",
+        "source": "The Block",
+        "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+        "pubDate": "2026-12-10",
+        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/upbit-bitcoin.png"
       },
       {
         "rank": 10,
-        "title": "Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo",
-        "summary": "Circle prevailed in a legal dispute with medical technology company CelaCare over $1 million in USDC inadvertently sent to an uncontrolled Ethereum address due to a typographical error. The ruling reinforces the irreversible nature of blockchain transactions and limited recourse options for user errors.",
-        "source": "The Block",
-        "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
-        "pubDate": "2026-12-08",
-        "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2228682307-scaled.jpg"
+        "title": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+        "summary": "French legislators have introduced a bill that would criminalize transactions using privacy-enhancing cryptocurrencies and mixers, with penalties including five-year jail terms, while also requiring holders to declare self-custody wallets exceeding €50,000. The proposal reflects escalating regulatory pressure on anonymity-enhancing technologies across Europe.",
+        "source": "Decrypt",
+        "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+        "pubDate": "2026-12-10",
+        "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Jail-cell-2-gID_7.png"
+      }
+    ],
+    "health-biotech": [
+      {
+        "rank": 1,
+        "title": "Otsuka, Ionis detail impressive Phase 3 success in genetic form of ALS",
+        "summary": "Otsuka and Ionis announced positive Phase 3 results for a treatment targeting the rare FUS gene mutation form of ALS, demonstrating clinical efficacy after 72 weeks of therapy. This breakthrough represents a significant advancement in addressing a previously difficult-to-treat genetic variant of the neurodegenerative disease.",
+        "source": "Endpoints News",
+        "link": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 2,
+        "title": "Alzheimer's research success brings 'hope' to Down syndrome community",
+        "summary": "Recent advances in Alzheimer's drug research are generating optimism within the Down syndrome advocacy community, as the conditions share common pathological pathways. These developments could potentially unlock new therapeutic approaches for individuals with Down syndrome facing elevated Alzheimer's risk.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/F0010592-Brain_with_Alzheimer_s_disease_CT_scan-1024x576.jpg"
+      },
+      {
+        "rank": 3,
+        "title": "Bristol Myers to buy blood disorder biotech Halia for $1.8B",
+        "summary": "Bristol Myers Squibb announced its acquisition of Halia Therapeutics for $1.8 billion in cash, expanding its portfolio in blood disorder treatments. The deal reflects continued consolidation activity within the pharmaceutical industry as major players strengthen their therapeutic capabilities.",
+        "source": "Endpoints News",
+        "link": "https://endpoints.news/bristol-myers-to-buy-blood-disorder-biotech-halia-for-1-8b/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 4,
+        "title": "In a first, mouse embryos were grown entirely outside the womb until organs began forming",
+        "summary": "Scientists achieved a scientific milestone by growing mouse embryos from fertilization through early organogenesis entirely outside the uterus using ex vivo culture systems. This breakthrough could advance understanding of embryonic development and potentially improve reproductive medicine and developmental biology research.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
+        "pubDate": "2026-12-10",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-1238307870-1024x576.jpg"
+      },
+      {
+        "rank": 5,
+        "title": "Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+        "summary": "Novartis leadership stated that three deaths observed in clinical trials of its CAR-T therapy for autoimmune conditions were unlikely attributable to the drug's manufacturing process, contradicting earlier speculation. The company's assessment carries implications for the safety profile and development trajectory of this novel therapeutic approach.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
+        "pubDate": "2026-12-09",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP25353723882467-1024x576.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "White House, FDA, and state officials wrestle with 'puzzle' of health AI oversight",
+        "summary": "Federal and state health officials acknowledged significant regulatory ambiguity regarding oversight of autonomous artificial intelligence tools in healthcare, with no immediate consensus on jurisdiction or responsibility. The lack of regulatory clarity poses challenges for the deployment and governance of AI-driven medical technologies.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+        "pubDate": "2026-12-09",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/ai_summit_2026-1776-1024x576.jpg"
+      },
+      {
+        "rank": 7,
+        "title": "Six takeaways from Belén Garijo's pipeline cuts and reorganization at Sanofi",
+        "summary": "Sanofi CEO Belén Garijo announced a comprehensive strategic reorganization including significant pipeline reductions, with decisive exits from oncology and non-rare neurology programs. The restructuring reflects a sharper focus on the company's core therapeutic areas and signals major portfolio realignment within the global pharmaceutical landscape.",
+        "source": "Endpoints News",
+        "link": "https://endpoints.news/six-takeaways-from-belen-garijos-sanofi-pipeline-cuts-and-reorganization/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 8,
+        "title": "Ro secures up to $2B from General Catalyst to get more customers",
+        "summary": "Health technology company Ro secured up to $2 billion in funding from venture firm General Catalyst to accelerate customer acquisition amid the booming GLP-1 pharmaceutical market. The investment underscores robust interest in digital health platforms positioned to capitalize on growing demand for weight-loss and metabolic disease treatments.",
+        "source": "Endpoints News",
+        "link": "https://endpoints.news/ro-secures-up-to-2b-from-general-catalyst-to-get-more-customers/",
+        "pubDate": "2026-12-10",
+        "image": null
+      },
+      {
+        "rank": 9,
+        "title": "Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+        "summary": "The Trump administration petitioned the Supreme Court to review an Oregon drug pricing transparency law, arguing it violates First Amendment protections. The case raises significant questions about the balance between pharmaceutical price transparency and free speech considerations in healthcare policy.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+        "pubDate": "2026-12-09",
+        "image": "https://www.statnews.com/wp-content/uploads/2023/12/AdobeStock_21652882-1024x576.jpeg"
+      },
+      {
+        "rank": 10,
+        "title": "NIH director says he would step down if political pressure derailed agency's mission",
+        "summary": "NIH Director Jay Bhattacharya stated he would resign if political interference compromised his objective to establish space for independent scientific research and work. His statement reflects broader concerns about maintaining scientific autonomy and institutional integrity within federal health research agencies.",
+        "source": "STAT News",
+        "link": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss",
+        "pubDate": "2026-12-09",
+        "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2276893040-1024x576.jpg"
+      }
+    ],
+    "cybersecurity": [
+      {
+        "rank": 1,
+        "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+        "summary": "Nearly 70 percent of websites are vulnerable to a pair of critical PHP vulnerabilities that allow attackers to seize full control of affected servers. Working exploits for these flaws are already being actively exploited in the wild, with widespread site outages expected.",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+        "pubDate": "2026-10-01T00:00:00Z",
+        "image": null
+      },
+      {
+        "rank": 2,
+        "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+        "summary": "CVE-2026-142748, a critical unauthenticated remote code execution vulnerability affecting Microsoft Internet Information Services with a CVSS score of 9.8, is already under active exploitation less than 24 hours after public disclosure. The flaw impacts classic ASP.NET environments across .NET 5+ and .NET Core platforms.",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws-exploitation-attempts.html",
+        "pubDate": "2026-12-01T00:00:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg"
+      },
+      {
+        "rank": 3,
+        "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+        "summary": "A security vulnerability in Optimizely, a popular website customization platform, allowed malware to be injected into at least 178 high-profile websites including BBC, CNN, Equifax, Ledger, and Zoom. The incident exposed visitors to data-stealing malicious software and was exacerbated by weak content security policies on major websites.",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+        "pubDate": "2026-11-01T00:00:00Z",
+        "image": null
+      },
+      {
+        "rank": 4,
+        "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+        "summary": "Threat actors have been observed launching exploitation attempts against Ivanti IT Service Management (ITSM) systems through crafted HTTP POST requests containing JSON-based .NET payloads, according to telemetry data. The attacks targeting the critical remote code execution vulnerability began immediately after patch availability.",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "pubDate": "2026-12-01T00:00:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg"
+      },
+      {
+        "rank": 5,
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "summary": "Cisco has released security updates for CVE-2026-131530, a critical code injection vulnerability in the Anti-Spam engine of Cisco Secure Email Gateway that is currently under active exploitation. The flaw allows unauthenticated remote attackers to execute arbitrary code on affected systems.",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email-gateway-flaw.html",
+        "pubDate": "2026-12-01T00:00:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg"
+      },
+      {
+        "rank": 6,
+        "title": "Who Runs the Ransomware Group Qilin?",
+        "summary": "Qilin has emerged as the world's most active ransomware affiliate program with at least 365 victim organizations claimed in the past three months alone. Security researchers have identified the ransomware group's administrator as a 36-year-old man living in St. Petersburg, Russia, based on operational security mistakes made over the past decade.",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+        "pubDate": "2026-11-01T00:00:00Z",
+        "image": null
+      },
+      {
+        "rank": 7,
+        "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+        "summary": "Google coordinated with industry partners to dismantle a botnet comprising over 1.3 million compromised Android TV set-top boxes that were secretly renting users' Internet connections and conducting advertising fraud. The takedown is expected to sever the botnet's access to more than 10 million additional compromised IoT devices including healthcare systems.",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+        "pubDate": "2026-11-01T00:00:00Z",
+        "image": null
+      },
+      {
+        "rank": 8,
+        "title": "CTO of 'RansomwareHelp' Indicted for Wire Fraud",
+        "summary": "The chief technology officer and co-founder of ransomwarehelp.com has been charged with wire fraud following an FBI sting operation that revealed the company was not actually decrypting ransomware-locked data. Instead, the company was simply purchasing decryption keys from attackers and charging victims substantial markups for fraudulent services.",
+        "source": "Krebs on Security",
+        "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+        "pubDate": "2026-11-01T00:00:00Z",
+        "image": null
+      },
+      {
+        "rank": 9,
+        "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+        "summary": "Researchers have disclosed details of TURNTAG, an industrial control systems malware targeting internet-exposed Rockwell Automation programmable logic controllers at water, wastewater, oil and gas, and manufacturing facilities. The malware is capable of altering critical alarm and safety settings at scale across critical infrastructure sectors.",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and-safety-settings.html",
+        "pubDate": "2026-12-01T00:00:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
+      },
+      {
+        "rank": 10,
+        "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+        "summary": "A critical vulnerability in Apache HTTP Server's HTTP/2 module allows remote attackers to corrupt server memory and potentially achieve remote code execution. The flaw affects only servers with HTTP/2 enabled and reverse DNS lookups configured, and has been patched in version 2.4.72.",
+        "source": "The Hacker News",
+        "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "pubDate": "2026-12-01T00:00:00Z",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg"
       }
     ],
     "startups-vc": [
       {
         "rank": 1,
-        "title": "Inference startup Baseten raises $3B at $30B valuation",
-        "summary": "Baseten, an AI inference platform, has raised $3 billion at a $30 billion valuation, more than doubling its valuation from just six months prior. The funding round underscores robust investor appetite for AI infrastructure startups addressing computation and deployment challenges.",
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "summary": "Exa, an AI-focused search engine for agents, has raised $500 million in a funding round that values the company at $7 billion, representing a threefold increase in valuation within seven months. The startup is positioning itself as a next-generation information organizer, drawing parallels to Google's early mission.",
         "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-        "pubDate": "2026-12-03",
+        "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "pubDate": "2026-12-09",
         "image": null
       },
       {
         "rank": 2,
-        "title": "T. Rowe Price raises $880M for late-stage startups",
-        "summary": "The 89-year-old investment firm T. Rowe Price has closed an $880 million fund dedicated to late-stage startup investments, targeting companies like Anthropic and Databricks ahead of their public market debuts. The move signals traditional financial institutions' increased focus on private technology investments.",
-        "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-        "pubDate": "2026-12-03",
-        "image": null
+        "title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+        "summary": "Foundational AI, robotics, and aerospace emerged as standout venture capital sectors in 2026, with funding to these areas more than doubling and in some cases tripling compared to previous years. The data reflects growing investor confidence in transformative technologies reshaping multiple industries.",
+        "source": "Crunchbase News",
+        "link": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+        "pubDate": "2026-12-09",
+        "image": "https://news.crunchbase.com/wp-content/uploads/Money_Rocket.jpg"
       },
       {
         "rank": 3,
-        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-        "summary": "Mecka, which provides training data to AI labs for robotics model development, has raised $126 million at a $1.4 billion valuation in an accelerated funding cycle. The rapid capital raise reflects strong investor confidence in AI-driven robotics infrastructure.",
-        "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-        "pubDate": "2026-12-08",
-        "image": null
+        "title": "Quantum Startup Funding Hits All-Time High",
+        "summary": "Quantum computing startups reached a record funding milestone with over $6.5 billion raised across seed through growth-stage rounds in 2026, representing a 60 percent increase from the previous record set in 2025. The surge reflects accelerating investor interest in quantum technologies.",
+        "source": "Crunchbase News",
+        "link": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+        "pubDate": "2026-12-09",
+        "image": "https://news.crunchbase.com/wp-content/uploads/Nuclear.jpeg"
       },
       {
         "rank": 4,
-        "title": "Uber backs Brazil's newest unicorn Mottu in $125M deal",
-        "summary": "Uber has led a $125 million investment round in Brazilian motorcycle rental startup Mottu, valuing the company at $1.2 billion and establishing it as the country's newest unicorn. The investment expands Uber's portfolio in emerging markets and alternative mobility solutions.",
+        "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+        "summary": "Hercules, a startup co-founded by an entrepreneur with an Amazon exit, has raised $41 million from prominent investors including General Catalyst and a16z to enable businesses to replace commercial software with AI-generated custom applications. The company is tapping into growing demand for personalized enterprise software solutions.",
         "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-        "pubDate": "2026-12-08",
+        "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "pubDate": "2026-12-09",
         "image": null
       },
       {
         "rank": 5,
-        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem",
-        "summary": "Formal, founded by Mokhtar Bacha, has secured $35 million from Andreessen Horowitz and Thrive Capital to address AI security at the network layer, controlling agent permissions and capabilities. The startup has rapidly attracted marquee customers by focusing on a critical gap in AI infrastructure security.",
+        "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+        "summary": "Karta has secured $50 million in Series B funding led by Norwest and supported by Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck to expand its fintech platform enabling international users to access American credit card services. The funding validates the market opportunity in cross-border financial services.",
         "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-        "pubDate": "2026-12-08",
+        "link": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+        "pubDate": "2026-12-09",
         "image": null
       },
       {
         "rank": 6,
-        "title": "Crunchbase Predicts: What Startup Buyers Will Look For In 2027",
-        "summary": "Crunchbase analysis and industry sources indicate that M&A activity is expected to accelerate in 2027, with generative AI and agentic AI startups positioned as primary acquisition targets. The trend reflects corporate strategies to build AI capabilities through acquisition rather than organic development.",
+        "title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
+        "summary": "Venture investors are grappling with how to respond when artificial intelligence fundamentally reshapes the opportunity landscape for portfolio companies, requiring decisions between building new capabilities, partnering, or pursuing acquisitions. The analysis suggests that effective venture partners can help founders recognize strategic pivots even when they diverge from original investment theses.",
         "source": "Crunchbase News",
-        "link": "https://news.crunchbase.com/ma/ai-startup-acquisition-predictions-outlook-2027-companies-agentic-genai/",
-        "pubDate": "2026-12",
-        "image": "https://news.crunchbase.com/wp-content/uploads/MA-shopping-1024x576.jpg"
+        "link": "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/",
+        "pubDate": "2026-12-09",
+        "image": "https://news.crunchbase.com/wp-content/uploads/Exit-map-1024x576.jpg"
       },
       {
         "rank": 7,
-        "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
-        "summary": "ContextPath, a London-based startup founded by former Meta engineers from WhatsApp Business Messaging, has raised $6.5 million in its first institutional funding round. The company provides software to help enterprises identify which business processes to automate and maintain AI tool relevance.",
-        "source": "Crunchbase News",
-        "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
-        "pubDate": "2026-12",
-        "image": "https://news.crunchbase.com/wp-content/uploads/Quarterly-agenticAI.jpg"
+        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "summary": "AgentPhone, a Y Combinator-backed startup, has raised $4.5 million to enable AI agents to independently obtain phone numbers and communicate across multiple messaging platforms. The funding demonstrates growing investor interest in infrastructure supporting autonomous agent deployment.",
+        "source": "TechCrunch Startups",
+        "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "pubDate": "2026-12-09",
+        "image": null
       },
       {
         "rank": 8,
-        "title": "Grubhub co-founder's AI-native food-ordering startup Bites raises $6M",
-        "summary": "Bites, an AI-native food ordering platform founded by a Grubhub co-founder, has raised $6 million to disrupt the online food delivery market by connecting consumers directly with restaurants. The startup leverages AI assistants to bypass traditional third-party marketplace intermediaries like DoorDash and Uber Eats.",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "summary": "Anything has discontinued its AI app-building product approximately one year after achieving a $100 million valuation, redirecting customers to competitor Replit. The shutdown illustrates the challenges facing AI-powered development tools in an increasingly competitive market.",
         "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-        "pubDate": "2026-12-08",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "pubDate": "2026-12-06",
         "image": null
       },
       {
         "rank": 9,
-        "title": "A former textile factory in Lithuania aims to become Europe's largest tech campus",
-        "summary": "Tech Zity Vilnius has officially opened its first two buildings in a converted textile factory to serve Lithuania's growing startup ecosystem and emerging scale-ups requiring larger facilities. The development reflects the region's expanding technology sector and infrastructure investments.",
-        "source": "TechCrunch Startups",
-        "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-        "pubDate": "2026-12-04",
-        "image": null
+        "title": "Exclusive: Brazil's Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
+        "summary": "Fly Media has secured $10 million in funding to expand its animated character-driven content, exemplified by the successful Brazilian influencer Malu Sinistra, into the U.S. market. The company is capitalizing on the growing popularity of AI-generated animated content and digital influencers.",
+        "source": "Crunchbase News",
+        "link": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+        "pubDate": "2026-12-09",
+        "image": "https://news.crunchbase.com/wp-content/uploads/IMG_WEBSITE_002-1024x581.png"
       },
       {
         "rank": 10,
-        "title": "The Frontier Is Now Priced. Next Comes The Hard Part.",
-        "summary": "Analysis from industry sources examines the distinction between AI system capability and economic value, noting that sustained commercial viability depends on consistent performance in complex, error-sensitive environments rather than peak performance metrics. The piece highlights the investment community's shift toward evaluating practical AI utility over theoretical capabilities.",
-        "source": "Crunchbase News",
-        "link": "https://news.crunchbase.com/ai/anthropic-ipo-analysis-economic-impact-pricing-ai-alexander-kardos-nyheim-thomson-reuters-safe-sign-technologies/",
-        "pubDate": "2026-12",
-        "image": "https://news.crunchbase.com/wp-content/uploads/Generic-ai-funding.jpg"
+        "title": "Tokens Up 52×, Spend Up Just 8.4×: 5 Big Learnings From The Latest OpenRouter AI Report",
+        "summary": "OpenRouter's State of AI 2026 report covering 3.13 quadrillion tokens and 209 billion requests reveals a significant efficiency gap, with token usage growing 52 times faster than spending in the past year. The analysis provides insights into AI model consumption patterns and cost optimization trends across developer and enterprise users.",
+        "source": "SaaStr",
+        "link": "https://www.saastr.com/tokens-up-52x-spend-up-just-8-4x-5-big-learnings-from-the-latest-openrouter-ai-report/",
+        "pubDate": "2026-12-09",
+        "image": null
       }
     ],
     "energy-climate": [
       {
         "rank": 1,
-        "title": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
-        "summary": "The COP31 climate talks in Antalya, Turkey concluded with agreements on nature, food systems, forests, and ocean protection, though negotiators failed to secure a comprehensive \"pact\" on these interconnected issues. The outcomes represent the international community's efforts to address climate impacts across multiple ecosystems and sectors.",
+        "title": "UN land report: Five key takeaways for climate, food, nature and people",
+        "summary": "A new UN report identifies land degradation and desertification as posing a grave and immediate threat to global climate, food security, biodiversity, and human populations. The findings underscore the interconnected nature of land use, climate change, and sustainability challenges affecting multiple sectors.",
         "source": "Carbon Brief",
-        "link": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
-        "pubDate": "2026-12-09",
+        "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 2,
-        "title": "Explainer: How climate change is affecting the Earth's 'carbon sinks'",
-        "summary": "The article examines the critical role of carbon sinks—natural systems that absorb and store carbon dioxide—and how climate change is degrading their effectiveness. Understanding these processes is essential for comprehending feedback loops in the climate system and the planet's capacity to mitigate atmospheric CO2 accumulation.",
-        "source": "Carbon Brief",
-        "link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
-        "pubDate": "2026-12-09",
+        "title": "EU targets solar inverters in push to cut high-risk dependencies",
+        "summary": "The European Commission has identified solar inverters as a critical supply chain requiring urgent action under its new DiversifyEU package, citing an 80 percent dependency on external sources. The move aims to reduce Europe's vulnerability in renewable energy infrastructure amid broader efforts to diversify clean technology supply chains.",
+        "source": "PV Magazine",
+        "link": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 3,
-        "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
-        "summary": "US solar installations reached 10.4 GW in Q3 2026, bringing cumulative capacity to 310 GW, while developers have secured a substantial 250 GW pipeline of projects eligible for federal tax credits. This milestone reflects the rapid acceleration of solar deployment in the United States and strong market confidence in renewable energy expansion.",
+        "title": "German parliament set to vote on 2027 renewables law and grid package",
+        "summary": "Germany's Bundestag is scheduled to vote on amendments to the 2027 Renewable Energy Sources Act and a grid-connection package on December 10, following committee approval of the revised bills. The legislation represents a significant step in Germany's efforts to accelerate renewable energy deployment and modernize its electrical grid infrastructure.",
         "source": "PV Magazine",
-        "link": "https://www.pv-magazine.com/2026/12/08/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline/",
-        "pubDate": "2026-12-08",
+        "link": "https://www.pv-magazine.com/2026/12/10/german-parliament-set-to-vote-on-2027-renewables-law-and-grid-package/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 4,
-        "title": "'Sinking' African megacities will expose seven million people to flooding by 2050",
-        "summary": "Subsiding land combined with rising sea levels threatens to expose over seven million residents in Africa's coastal megacities to severe flooding by 2050, compounding the region's climate vulnerability. This climate-driven crisis underscores the disproportionate impact of climate change on developing nations and the urgent need for adaptation measures.",
+        "title": "Seeking new fossil-fuel imports after Hormuz 'like Stockholm syndrome', says IEA's Birol",
+        "summary": "The International Energy Agency's director characterizes fossil-fuel importing nations' efforts to secure new oil and gas supplies from volatile international markets following the Hormuz crisis as economically counterproductive. The statement highlights the geopolitical tensions driving energy security concerns and the potential consequences of continued fossil fuel dependency.",
         "source": "Carbon Brief",
-        "link": "https://www.carbonbrief.org/sinking-african-megacities-will-expose-seven-million-people-to-flooding-by-2050",
-        "pubDate": "2026-12-09",
+        "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 5,
-        "title": "Germany nears deal on 2027 renewables law and grid connection reforms",
-        "summary": "German governing parties have reached an agreement on renewable energy legislation and grid reforms that will maintain fixed feed-in tariffs for small solar installations through 2030 before transitioning to direct marketing. The deal balances continued support for distributed solar deployment with long-term market reforms necessary for grid integration.",
+        "title": "Masdar inks PPA for 400 MW floating PV project in Malaysia",
+        "summary": "Masdar has signed a power purchase agreement for a 400 megawatt floating solar array to be constructed on the reservoir of the 944 MW Murum hydropower plant in Sarawak, Malaysia. The project demonstrates the growing deployment of floating photovoltaic technology as a means to optimize land use and leverage existing water infrastructure for renewable energy generation.",
         "source": "PV Magazine",
-        "link": "https://www.pv-magazine.com/2026/12/09/germany-nears-deal-on-2027-renewables-law-and-grid-connection-reforms/",
-        "pubDate": "2026-12-09",
+        "link": "https://www.pv-magazine.com/2026/12/10/masdar-inks-ppa-for-400-mw-floating-pv-project-in-malaysia/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 6,
-        "title": "National Grid secures $1.55bn to strengthen UK electricity network",
-        "summary": "National Grid Electricity Transmission has secured £1.2 billion ($1.55 billion) from the UK's National Wealth Fund to invest in critical infrastructure upgrades aimed at enhancing electricity network reliability, affordability, and resilience. The investment reflects government commitment to modernizing grid infrastructure to support renewable energy integration and energy security.",
-        "source": "Energy Monitor",
-        "link": "https://www.energymonitor.ai/news/national-grid-uk-electricity-network/",
-        "pubDate": "2026-12-09",
+        "title": "Construction progresses on 261 MW solar-plus-storage project in Indonesia",
+        "summary": "A 260.88 megawatt solar project coupled with 80 megawatt/80 megawatt-hour of battery energy storage is under construction in Indonesia with an expected operational start date of April 2027. The integrated solar-storage facility exemplifies the increasing trend of pairing renewable generation with energy storage to enhance grid stability and reliability in developing markets.",
+        "source": "PV Magazine",
+        "link": "https://www.pv-magazine.com/2026/12/10/construction-progresses-on-261-mw-solar-plus-storage-project-in-indonesia/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 7,
-        "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-        "summary": "Following Spain's snap election, a centre-right government is poised to replace the centre-left administration of Pedro Sánchez, raising questions about the future direction of Spanish climate and energy policy. The shift in political leadership could have significant implications for Spain's renewable energy targets and EU climate commitments.",
-        "source": "Carbon Brief",
-        "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-        "pubDate": "2026-12-09",
+        "title": "Statkraft signs agreement for UK's offshore wind farm",
+        "summary": "Statkraft has executed a power purchase agreement with the Norfolk Vanguard East offshore wind farm, covering approximately 345 megawatts of the facility's expected capacity. The agreement secures long-term renewable energy supply and reflects continued investment in offshore wind development as a key component of the United Kingdom's decarbonization strategy.",
+        "source": "Energy Monitor",
+        "link": "https://www.energymonitor.ai/news/statkraft-agreement-offshore-wind-farm/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 8,
-        "title": "Brazil regulator approves charge that could cut distributed solar tariff benefit by 52.4%",
-        "summary": "Brazil's electricity regulator has approved a new tariff charge that could reduce the financial incentives for distributed solar generation consumers by 52.4% in 2027, sparking industry concerns about insufficient cost-benefit analysis. The policy decision threatens to dampen Brazil's distributed solar market expansion despite strong regulatory momentum in recent years.",
+        "title": "German study puts co-located battery revenues within 4% of standalone",
+        "summary": "A German analysis demonstrates that solar-plus-storage projects achieved revenues just 3.9 percent below those of standalone battery installations over a 12-month period through June 2026, with real-time generation data optimization enhancing overall returns. The findings suggest that co-located renewable and storage systems can be economically competitive with dedicated energy storage facilities.",
         "source": "PV Magazine",
-        "link": "https://www.pv-magazine.com/2026/12/09/brazil-regulator-approves-charge-that-could-cut-distributed-solar-tariff-benefit-by-52-4/",
-        "pubDate": "2026-12-09",
+        "link": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 9,
-        "title": "Laos starts exports from 181 MW solar project to Cambodia",
-        "summary": "The first phase of Laos's Phonsa-at solar project has commenced commercial exports of 100 MWac to Cambodia, with additional phases incorporating battery storage and a 168 MW hydropower facility. The regional energy collaboration represents Southeast Asia's expanding renewable energy infrastructure and cross-border power trade.",
-        "source": "PV Magazine",
-        "link": "https://www.pv-magazine.com/2026/12/09/laos-starts-exports-from-181-mw-solar-project-to-cambodia/",
-        "pubDate": "2026-12-09",
+        "title": "Ormat and Oriah sign agreement for up to 1GW geothermal projects",
+        "summary": "Ormat Technologies has partnered with Oriah Geothermal to develop large-scale enhanced geothermal systems projects across Idaho and Oregon land, with potential capacity reaching one gigawatt. The collaboration advances exploration of next-generation geothermal technology as a dispatchable renewable energy source to support grid decarbonization efforts.",
+        "source": "Energy Monitor",
+        "link": "https://www.energymonitor.ai/news/ormat-oriah-sign-agreement-geothermal/",
+        "pubDate": "2026-12-10",
         "image": null
       },
       {
         "rank": 10,
-        "title": "European taxpayers should benefit European security and wealth – not deepen Europe's dependency on China",
-        "summary": "The European Solar Manufacturing Council calls for strengthened EU public procurement rules prioritizing European manufacturing, environmental sustainability, fair labor practices, and energy security over lowest-cost bids. The proposal includes stricter European-origin criteria, higher quality standards, forced-labor product exclusions, and Chinese inverter bans for public tenders.",
+        "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
+        "summary": "Nicaragua has announced plans to install 100 megawatts of battery energy storage systems with six-and-a-half-hour discharge duration by June 2027, as part of a broader strategy to deploy nearly 400 megawatts of solar capacity by 2027-28. The initiative reflects Central American efforts to accelerate renewable energy deployment and grid modernization.",
         "source": "PV Magazine",
-        "link": "https://www.pv-magazine.com/2026/12/09/european-taxpayers-should-benefit-european-security-and-wealth-not-deepen-europes-dependency-on-china/",
-        "pubDate": "2026-12-09",
+        "link": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027/",
+        "pubDate": "2026-12-10",
         "image": null
       }
     ],
     "asia-pacific": [
       {
         "rank": 1,
-        "title": "Despite surging exports, Chinese EVs lose global market share amid weak domestic demand",
-        "summary": "Chinese electric vehicle manufacturers saw their global market share decline to 63.7 percent in the first ten months of 2026 from 68.4 percent for all of 2025, despite increased export volumes. The decline reflects a significant domestic sales slump in mainland China, where over 50 EV builders face weakening demand.",
-        "source": "South China Morning Post",
-        "link": "https://www.scmp.com/business/china-business/article/3377398/despite-surging-exports-chinese-evs-lose-global-market-share-amid-weak-domestic-demand",
-        "pubDate": "2026-12-18",
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/4288c316-7c4c-49a9-8218-9041583a5be6_a98333d6.jpg?itok=ZBilmeND&v=1796798590"
+        "title": "China's Test an Escalation in Space Weaponization",
+        "summary": "China has tested an on-orbit kinetic anti-satellite system, marking a significant escalation in space weaponization capabilities beyond its previous ground-based anti-satellite systems. The development raises strategic concerns among regional and global powers regarding military dominance in space.",
+        "source": "The Diplomat",
+        "link": "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/",
+        "pubDate": "2026-12-01",
+        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-09-230005.jpg"
       },
       {
         "rank": 2,
-        "title": "China, Russia and Mongolia pledge to resist 'external interference' and boost connectivity",
-        "summary": "High-level security officials from China, Russia, and Mongolia met in Beijing to strengthen strategic alignment and pledge resistance to external interference. The trilateral meeting among top diplomats signals deepening geopolitical cooperation among the three nations.",
-        "source": "South China Morning Post",
-        "link": "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity",
-        "pubDate": "2026-12-18",
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/ac9c963d-c8b1-4979-a771-2ce65063124f_7cf5196b.jpg?itok=k3GtWvH9&v=1796800242"
+        "title": "China's AI Development Hits a Critical Crossroads",
+        "summary": "China's artificial intelligence industry faces mounting pressure as the United States tightens technological restrictions, squeezing the sector on multiple fronts. The constraints threaten China's competitive position in one of the world's most strategically important technology domains.",
+        "source": "The Diplomat",
+        "link": "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/",
+        "pubDate": "2026-12-01",
+        "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/01/thediplomat_2025-01-28-155029.jpg"
       },
       {
         "rank": 3,
-        "title": "Modi's 4 Nation Tour: India Reboots Its Trade Diplomacy",
-        "summary": "India is pursuing diversified trade partnerships through high-level diplomatic engagement across multiple nations. New Delhi is strategically hedging its economic interests by investing in partnerships with significant growth potential.",
-        "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/modis-4-nation-tour-india-reboots-its-trade-diplomacy/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-08-223059.jpeg"
+        "title": "Chinese AI Champion DeepSeek Said to Target US$250 Billion Valuation in Shanghai IPO",
+        "summary": "Chinese artificial intelligence startup DeepSeek is pursuing a Shanghai IPO with a valuation target of approximately $250 billion, representing a nearly threefold increase in valuation within months. The planned listing demonstrates continued investor confidence in China's AI sector despite global concerns and domestic market volatility.",
+        "source": "South China Morning Post",
+        "link": "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo/",
+        "pubDate": "2026-12-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/3fb348a7-3ce2-4da4-9bb2-83dde76207b3_432c09c5.jpg?itok=9LwwWiYC&v=1796899323"
       },
       {
         "rank": 4,
-        "title": "Japan resists unreasonable US demands to fund nuclear reactors, mineral projects",
-        "summary": "Japan has formally protested US requests to fund small modular nuclear reactors and critical mineral projects, citing unresolved nuclear liability issues and concerns over commercial viability. Japanese Trade Minister Ryosei Akazawa has sent multiple letters to US Commerce Secretary demanding withdrawal of the funding requests.",
+        "title": "China Draws European Officials Seeking Trade Deals and a Voice Ahead of G20",
+        "summary": "Senior European officials from Germany, Poland, and France conducted high-level diplomatic visits to Beijing, reflecting European efforts to address trade imbalances with China and maintain strategic influence ahead of G20 deliberations. The diplomatic surge underscores European concerns about economic competition and geopolitical sidelining on major issues.",
         "source": "South China Morning Post",
-        "link": "https://www.scmp.com/news/asia/east-asia/article/3377410/japan-resists-unreasonable-us-demands-fund-nuclear-reactors-mineral-projects",
-        "pubDate": "2026-12-18",
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/7c9905b4-e725-4dff-bd36-05d8b247c6f9_6703ebf6.jpg?itok=lol3LMHG&v=1796802106"
+        "link": "https://www.scmp.com/news/china/diplomacy/article/3377613/china-draws-european-officials-seeking-trade-deals-and-voice-ahead-g20/",
+        "pubDate": "2026-12-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/eaa66098-a3c5-4f4b-a443-e9d6a0a93e7f_fa8b5d38.jpg?itok=f2LUquuB&v=1796900443"
       },
       {
         "rank": 5,
-        "title": "Rethinking Taiwan's Opposition Strategy for 2028",
-        "summary": "Taiwan's opposition KMT party must reconsider its electoral strategy if it hopes to achieve political power in 2028. The analysis suggests that political accommodation with Beijing or adherence to outdated political formulas will not deliver electoral success.",
+        "title": "The Quad Is Back. Now It Has to Learn to Play Its Hand.",
+        "summary": "The Quad alliance of India, Japan, Australia, and the United States faces strategic opportunities and challenges as it adapts to evolving U.S.-China relations under the Trump administration. The grouping must refine its coordination to effectively advance shared interests amid shifting geopolitical dynamics.",
         "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/rethinking-taiwans-opposition-strategy-for-2028/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-01-221059.jpg"
+        "link": "https://thediplomat.com/2026/12/the-quad-is-back-now-it-has-to-learn-to-play-its-hand/",
+        "pubDate": "2026-12-01",
+        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/11/thediplomat_2026-11-18-221258.jpg"
       },
       {
         "rank": 6,
-        "title": "Beijing Is Woven into China's AI Ecosystem, Even Without State Ownership",
-        "summary": "Private Chinese technology companies maintain extensive ownership ties to state actors at middle corporate tiers, creating state influence over the AI sector outside direct ownership structures. This arrangement operates within a blind spot of US export control mechanisms.",
-        "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/beijing-is-woven-into-chinas-ai-ecosystem-even-without-state-ownership/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/06/thediplomat_2025-06-20-054946.jpg"
+        "title": "Huawei Chip Unit HiSilicon Doubles Smartphone Market Share, Defying Dip",
+        "summary": "Huawei's chip design subsidiary HiSilicon doubled its global smartphone chipset market share to 6 percent in the third quarter, driven by rising sales of Kirin-powered flagship devices. The achievement demonstrates China's progress in overcoming U.S. sanctions and establishing domestic semiconductor capabilities.",
+        "source": "South China Morning Post",
+        "link": "https://www.scmp.com/tech/big-tech/article/3377558/huawei-chip-unit-hisilicon-doubles-smartphone-market-share-defying-dip/",
+        "pubDate": "2026-12-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/c494f02d-8278-4b4b-9067-027aba6e687b_0b75b640.jpg?itok=e-Py8OxE&v=1796886398"
       },
       {
         "rank": 7,
-        "title": "Malaysian troops detain 7 armed Filipinos in boat off Sabah",
-        "summary": "Malaysian soldiers detained seven armed Filipinos and confiscated six firearms from a speedboat approaching Sabah's coastal waters. Two detainees allegedly wore Philippine police uniforms, though the purpose and origin of the armed group remain unclear.",
-        "source": "South China Morning Post",
-        "link": "https://www.scmp.com/week-asia/people/article/3377412/malaysian-troops-detain-7-armed-filipinos-boat-sabah",
-        "pubDate": "2026-12-18",
-        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/09/8ec03a8c-6a95-45ba-8008-53ebeaf90cbb_348a8a70.jpg?itok=uTtKguVe&v=1796803136"
+        "title": "Vietnam, Indonesia on Cusp of Concluding Trade Agreements With US",
+        "summary": "Vietnam and Indonesia are nearing completion of trade agreements with the Trump administration following its April 2025 tariff announcements, signaling significant shifts in bilateral economic relationships. The negotiations reflect the broader realignment of U.S. trade policy in the Asia-Pacific region.",
+        "source": "The Diplomat",
+        "link": "https://thediplomat.com/2026/12/vietnam-indonesia-on-cusp-of-concluding-trade-agreements-with-us/",
+        "pubDate": "2026-12-01",
+        "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/07/thediplomat_2025-07-29-143258.jpg"
       },
       {
         "rank": 8,
-        "title": "Malaysia Carries Out Second Round of Refugee Deportations to Myanmar",
-        "summary": "Malaysia has conducted a second deportation operation returning refugees to Myanmar amid international criticism from civil society groups. Critics warn that deportees face risks of arbitrary arrest or forced military conscription upon return.",
+        "title": "China, Russia, Mongolia Hold Trilateral Security Meeting",
+        "summary": "China and Russia held a trilateral security meeting with Mongolia, underscoring deepening coordination among the three nations and Mongolia's strategic positioning amid great power competition. The engagement highlights risks of smaller regional powers becoming drawn into broader geopolitical rivalries.",
         "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/malaysia-carries-out-second-round-of-refugee-deportations-to-myanmar/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-08-124348.jpg"
+        "link": "https://thediplomat.com/2026/12/china-russia-mongolia-hold-trilateral-security-meeting/",
+        "pubDate": "2026-12-01",
+        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-10-051353.jpg"
       },
       {
         "rank": 9,
-        "title": "Pakistan Has Little Choice But to Secure and Restart Reko Diq",
-        "summary": "Pakistan is treating a recent attack on the Reko Diq mining site as a temporary disruption rather than a fundamental threat to its minerals strategy. The country's mineral development ambitions depend on securing and restarting operations at the critical mining facility.",
-        "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/pakistan-has-little-choice-but-to-secure-and-restart-reko-diq/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-08-213756.jpg"
+        "title": "Vietnam Showcases Its Weapons at International Expo While Maintaining Non-Alignment",
+        "summary": "Vietnam is leveraging the International Defence Expo 2026 to strengthen its domestic defence industry and diversify military partnerships while reaffirming its non-aligned foreign policy stance. The initiative reflects Vietnam's strategic balancing act between major powers amid regional security challenges.",
+        "source": "South China Morning Post",
+        "link": "https://www.scmp.com/week-asia/politics/article/3377609/vietnam-showcases-its-weapons-international-expo-while-maintaining-non-alignment/",
+        "pubDate": "2026-12-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/6c5d8b22-4c13-40d8-a24b-cbbe772bdba1_5a6e0e34.jpg?itok=VhPZpox8&v=1796898779"
       },
       {
         "rank": 10,
-        "title": "Indonesia's Surveillance Scandal and the Politics of Intelligence",
-        "summary": "Indonesia has significantly expanded surveillance capabilities since at least 2013 across three successive presidential administrations. The recently exposed surveillance program reveals the breadth of state intelligence infrastructure and its political dimensions.",
-        "source": "The Diplomat",
-        "link": "https://thediplomat.com/2026/12/indonesias-surveillance-scandal-and-the-politics-of-intelligence/",
-        "pubDate": "2026-12-18",
-        "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/08/thediplomat_2025-08-05-040824.jpg"
+        "title": "Pakistan Seeks Western Help After Deadly Breach at US$9 Billion Mine",
+        "summary": "Pakistan is requesting counterterrorism assistance from the United States and Five Eyes allies following a separatist militant attack on the Reko Diq copper and gold mining project, a critical infrastructure asset valued at $9 billion. The incident raises questions about security vulnerabilities in Pakistan's efforts to develop critical minerals production capacity.",
+        "source": "South China Morning Post",
+        "link": "https://www.scmp.com/week-asia/politics/article/3377598/pakistan-seeks-western-help-after-deadly-breach-us9-billion-mine/",
+        "pubDate": "2026-12-01",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/f04562c1-55fd-47a4-8f4c-e5ad8c907df2_a6419557.jpg?itok=ErF2PpV9&v=1796895664"
       }
     ]
   }
